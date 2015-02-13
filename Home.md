@@ -1,0 +1,1 @@
+This library is different from the other Material Navigation Drawer library, it doesn't force you to follow its UI framework. Say you can keep your current Activity hierarchy, just add the drawer to the Activity where you need it. With the other libraries, you have to do lots of refactor, change your Activities to Fragments to adapter its framework.
